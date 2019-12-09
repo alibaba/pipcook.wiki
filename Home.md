@@ -10,7 +10,7 @@ Pipcook 以前端工程师 0 门槛应用机器学习能力为使命，以引领
 
 Pipcook 的核心是一条 pipeline， 在这个 pipeline 中，将会有一系列插件嵌入，每个插件负责机器学习生命周期特定的环节。每个插件的输入和输出的数据将会在这个 pipeline 中流通。Pipcook 基于 Rxjs 的响应式框架，负责对 pipeline 中的数据进行响应、调度和管理。Pipcook 的这条 pipeline 如下图所示：
 
-![image.png](https://intranetproxy.alipay.com/skylark/lark/0/2019/png/218635/1573781596317-6c3766a3-7531-4e85-98b9-dcb6f03d910e.png#align=left&display=inline&height=485&name=image.png&originHeight=969&originWidth=2323&size=320688&status=done&style=none&width=1161.5)
+![image.png](https://img.alicdn.com/tfs/TB1P4S_p1T2gK0jSZFvXXXnFXXa-2323-969.png)
 
 我们的插件机制有很高的可扩展性，遵循着一个插件只做一件事情的原则，Flowcook 通过串联起这些插件来实现一个机器学习工程链路。同时，对于用户来讲，用户只需调用一些简单的 API，即可指定所需要的插件，搭建起一个项目来。
 
