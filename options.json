@@ -5,9 +5,35 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [],
+    "exclude": [
+      "DataAccess-插件.md",
+      "DataCollect-插件.md",
+      "DataProcess-插件.md",
+      "ModelDeploy-插件.md",
+      "ModelEvaluate-插件.md",
+      "ModelLoad-插件.md",
+      "ModelTrain-插件.md",
+      "pipcook-plugins-bayesian-classifier-model-load.md",
+      "pipcook-plugins-bayesian-classifier-model-train.md",
+      "pipcook-plugins-class-model-evaluate.md",
+      "pipcook-plugins-image-class-data-access.md",
+      "pipcook-plugins-image-class-data-collect.md",
+      "pipcook-plugins-image-class-data-process.md",
+      "pipcook-plugins-image-mnist-data-collect.md",
+      "pipcook-plugins-local-mobilenet-model-load.md",
+      "pipcook-plugins-model-train.md",
+      "pipcook-plugins-simple-cnn-model-load.md",
+      "pipcook-plugins-text-class-data-process.md",
+      "pipcook-plugins-text-csv-data-access.md"
+    ],
     "order": [
-      "Home.md"
+      "Pipcook-是什么？.md",
+      "快速入门.md",
+      "pipcook-cli.md",
+      "插件介绍.md",
+      "数据集.md",
+      "想要使用python？.md",
+      "开发者手册.md"
     ]
   },
   "separator": ":-",
