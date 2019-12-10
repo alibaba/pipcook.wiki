@@ -13,7 +13,7 @@
     * [pipcook plugins simple cnn model load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-simple-cnn-model-load)
     * [pipcook plugins model train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-model-train)
     * [pipcook plugins bayesian classifier model train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-bayesian-classifier-model-train)
-    * [pipcook plugins class model evaluate](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-class-model-evaluate)
+    * [pipcook plugins model evaluate](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-model-evaluate)
   * [数据集](https://github.com/alibaba/pipcook/wiki/%E6%95%B0%E6%8D%AE%E9%9B%86)
   * [想要使用 python?](https://github.com/alibaba/pipcook/wiki/%E6%83%B3%E8%A6%81%E4%BD%BF%E7%94%A8python%EF%BC%9F)
   * [开发者手册](https://github.com/alibaba/pipcook/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%89%8B%E5%86%8C)
