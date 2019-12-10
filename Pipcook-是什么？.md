@@ -17,7 +17,7 @@ Pipcook 的核心是一条 pipeline， 在这个 pipeline 中，将会有一系�
 
 ---
 
-是否已经迫不及待开始一个 Pipcook 工程?，请[参考这里来快速开始](https://www.yuque.com/queyue-lsdxp/in8hih/qm7a2i)一个工程吧
+是否已经迫不及待开始一个 Pipcook 工程?，请[参考这里来快速开始](https://github.com/alibaba/pipcook/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)一个工程吧
 
 <a name="uXh3I"></a>
 ### 概念
@@ -36,9 +36,9 @@ Pipcook 的核心是一条 pipeline， 在这个 pipeline 中，将会有一系�
 
 在亲手搭建了一个机器学习项目之后，您是否想了解 pipcook 的更多信息，您可以查看以下链接了解更多
 
-- [了解更多关于插件的信息](https://www.yuque.com/queyue-lsdxp/in8hih/ucrm9q)
-- [想要使用 python ？](https://www.yuque.com/queyue-lsdxp/in8hih/ic1cvg)
-- [了解更多命令行工具 pipcook-cli 的信息](https://www.yuque.com/queyue-lsdxp/in8hih/lrouoi)
+- [了解更多关于插件的信息](https://github.com/alibaba/pipcook/wiki/%E6%8F%92%E4%BB%B6%E4%BB%8B%E7%BB%8D)
+- [想要使用 python ？](https://github.com/alibaba/pipcook/wiki/%E6%83%B3%E8%A6%81%E4%BD%BF%E7%94%A8python%EF%BC%9F)
+- [了解更多命令行工具 pipcook-cli 的信息](https://github.com/alibaba/pipcook/wiki/pipcook-cli)
 
 
 <a name="fi47u"></a>
@@ -46,12 +46,4 @@ Pipcook 的核心是一条 pipeline， 在这个 pipeline 中，将会有一系�
 
 ---
 
-[了解我们的数据集规范](https://www.yuque.com/queyue-lsdxp/in8hih/gy0dyg)<br />了解我们的插件开发规范
-
-- [Data Collect](https://www.yuque.com/queyue-lsdxp/in8hih/ckdry3)
-- [Data Access](https://www.yuque.com/queyue-lsdxp/in8hih/rq1nts)
-- [Data Process](https://www.yuque.com/queyue-lsdxp/in8hih/nqvrti)
-- [Model Load](https://www.yuque.com/queyue-lsdxp/in8hih/hz4zpl)
-- [Model Train](https://www.yuque.com/queyue-lsdxp/in8hih/dzh0tg)
-- [Model Evaluate](https://www.yuque.com/queyue-lsdxp/in8hih/wsmdyu)
-- [Model Deploy](https://www.yuque.com/queyue-lsdxp/in8hih/iklc1d)
+请参考我们的[开发者手册](https://github.com/alibaba/pipcook/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%89%8B%E5%86%8C)
