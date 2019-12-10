@@ -1,4 +1,4 @@
-# @pipcook/pipcook-plugins-class-model-evaluate
+# @pipcook/pipcook-plugins-model-evaluate
 
 <a name="article-title"></a>
 # 
