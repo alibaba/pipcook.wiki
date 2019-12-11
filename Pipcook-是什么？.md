@@ -38,6 +38,7 @@ Pipcook 的核心是一条 pipeline， 在这个 pipeline 中，将会有一系�
 
 - [了解更多关于插件的信息](https://github.com/alibaba/pipcook/wiki/%E6%8F%92%E4%BB%B6%E4%BB%8B%E7%BB%8D)
 - [想要使用 python ？](https://github.com/alibaba/pipcook/wiki/%E6%83%B3%E8%A6%81%E4%BD%BF%E7%94%A8python%EF%BC%9F)
+- [了解更多内置 pipeline 的信息](https://github.com/alibaba/pipcook/wiki/%E5%86%85%E7%BD%AE-pipeline-%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D)
 - [了解更多命令行工具 pipcook-cli 的信息](https://github.com/alibaba/pipcook/wiki/pipcook-cli)
 
 
