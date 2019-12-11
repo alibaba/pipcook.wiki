@@ -46,5 +46,9 @@ Pipcook 的核心是一条 pipeline， 在这个 pipeline 中，将会有一系�
 ### 想要 Contribute ?
 
 ---
+我们非常您来参与 pipcook 的贡献，您可以
+- 开发插件，扩展 pipcook 的能力，支持的任务类型和模型
+- 给我们提出 bug 和意见，帮助我们改善 pipcook
+- 完善 pipcook-core
 
 请参考我们的[开发者手册](https://github.com/alibaba/pipcook/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%89%8B%E5%86%8C)
