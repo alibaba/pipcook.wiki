@@ -11,7 +11,9 @@ sudo npm install @pipcook/pipcook-cli -g
 #### 初始化一个 pipcook 项目
 
 ```typescript
-pipcook init
+pipcook init [OPTIONS]
+
+-c --client 指定npm客户端，例如可以指定为 cnpm, tnpm 等，默认为npm
 ```
 
 <a name="p1aoX"></a>
