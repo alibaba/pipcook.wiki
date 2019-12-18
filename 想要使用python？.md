@@ -1,3 +1,5 @@
+# 想要使用python？
+
 pipcook 的宗旨是服务于前端工程师，推动前端智能化发展，所以 pipcook 采用 JavaScript （TypeScript) 开发，给予开发者基于 JS 的 API 并且在全部的 pipeline 在 JS 的环境中运行。然而，现阶段在数学，数据分析，数据处理和机器学习领域，python 语言的类库更多，生态更加繁荣。因此，我们开发了 pipcook-python-node， 希望将整个 python的生态引入 pipcook， 并且以 JS 的方式调用 python 的类库，从而扩展 JS 的能力
 
 <a name="VLC91"></a>
@@ -15,6 +17,18 @@ pip 指向正确的 python 版本， 可以运行查看
 
 ```typescript
 pip --version
+```
+
+实际上当您使用 pipcook-python-node 的 api时，我们会自动在当前工作目录创建虚拟环境，但是为了保证环境配置正确，您也可以手动实现创建 python 虚拟环境，您可以在当前工作目录运行如下命令
+
+```typescript
+pip install virtualenv
+virtualenv --no-site-packages pipcook_venv
+```
+
+**我们强烈建议您使用我们的 docker 镜像去运行 pipcook，这样您不再需要执行上述命令，也不需要担心环境的问题, 可以参考**[**这里**](https://github.com/alibaba/pipcook/wiki/%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)**有详细的 docker 的信息**
+```typescript
+docker pull pipcook/pipcook
 ```
 
 <a name="XZqjF"></a>
