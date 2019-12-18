@@ -22,7 +22,7 @@
     * [pipcook plugins bayesian classifier model train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-bayesian-classifier-model-train)
     * [pipcook plugins image coco data collect](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-image-coco-data-collect)
     * [pipcook plugins detection detectron data access](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-data-access)
-    * [https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-load)
+    * [pipcook plugins detection detectron model load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-load)
     * [pipcook plugins detection detectron model train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-train)
     * [pipcook plugins detection detectron model evaluate](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-evaluate)
   * [开发者手册](https://github.com/alibaba/pipcook/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%89%8B%E5%86%8C)
