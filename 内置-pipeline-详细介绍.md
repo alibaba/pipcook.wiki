@@ -1,6 +1,8 @@
+# 内置 pipeline 详细介绍
+
 <a name="6WNZz"></a>
 ## 图片分类
-我们内置了多个插件可以组合完成一个图片分类的 pipeline， 下面我们通过介绍各个环节的插件来详细介绍这条 pipeline 是怎么完成工作的
+我们内置了多个插件可以组合完成一个图片分类的 pipeline， 下面我们通过介绍各个环节的插件来详细介绍这条 pipeline 是怎么完成工作的，相关代码您可以在[这里](https://github.com/alibaba/pipcook/blob/master/example/pipeline-databinding-image-classification.js)找到
 <a name="5qFXQ"></a>
 #### Data Collect
 我们内置了两个与图片分类有关的插件。
@@ -35,31 +37,30 @@
 
 <a name="D4TgZ"></a>
 ## 目标检测
-我们内置了多个插件可以组合完成一个目标检测的 pipeline， 下面我们通过介绍各个环节的插件来详细介绍这条 pipeline 是怎么完成工作的
+我们内置了多个插件可以组合完成一个目标检测的 pipeline， 注意，此目标检测链路基于 facebook 的开源框架 detectron， 此框架依赖 python 环境，如果想要使用我们的侨界链路，请参考[此篇](https://github.com/alibaba/pipcook/wiki/%E6%83%B3%E8%A6%81%E4%BD%BF%E7%94%A8python%EF%BC%9F)进行环境配置，下面我们通过介绍各个环节的插件来详细介绍这条 pipeline 是怎么完成工作的, 相关代码您可以在[这里](https://github.com/alibaba/pipcook/blob/master/example/pipeline-object-detection.js)找到
 <a name="5HEOk"></a>
 #### Data Collect
-我们内置了目标检测的数据收集插件 [@pipcook/pipcook-plugins-image-detection-data-collect](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-image-detection-data-collect), 此插件是通用的收集目标检测问题数据插件，此插件接受一个 url 或者 本地路径，这个 url 应该指向一个压缩 zip 包，这个包包含两个文件夹，annotations 和 images， annotations 里包含所有的注解 xml， images 里面包含着图片数据， 此插件将会收集这个类型的数据并且处理成 pipcook 标准数据集格式
-
+我们内置了目标检测的 coco data format 的数据收集插件 [@pipcook/pipcook-plugins-image-coco-data-collect](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-image-coco-data-collect), 此插件是通用的收集目标检测问题数据插件，此插件接受一个 url 或者 本地路径，可以为远程或者本地。使用本地路径，需要在路径前加上 file:// , 路径应该指向一个 zip 压缩文件，这个压缩文件包含一个 image 文件夹和一个 json 注解文件， image 文件夹里有所有图片，注解文件为 coco format 的注解，关于更多 coco format 的信息，可以参考这里
 <a name="SwqAD"></a>
 #### Data Access
-我们提供了内置的目标检测数据接入插件 [@pipcook/pipcook-plugins-image-detection-data-access](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-image-detection-data-access)<br />我们认为在经过 Data Collect 插件之后，目标检测已经具有了标准数据集格式，此插件将这种标准格式接入 pipeline，转化为 tf.data 形式的批量数据，供下游使用训练
+我们提供了内置的 detectron2 目标检测数据接入插件 [@pipcook/pipcook-plugins-detection-detectron-data-access](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-data-access)<br />此插件用于 detectron2 训练的链路中数据接入的部分，此插件将会把数据接入为 detectron2 接受的数据
 
 <a name="B3GtH"></a>
 #### Model Load
-我们提供了内置的目标检测模型载入插件[ @pipcook/pipcook-plugins-image-detection-model-load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-image-detection-model-load) 载入一个简单的目标检测模型
+我们提供了内置的目标检测模型载入插件[@pipcook/pipcook-plugins-detection-detectron-model-load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-load) 载入一个目标检测模型
 
 <a name="Ye7qy"></a>
 #### Model Train
-我们提供了内置的模型训练插件 [@pipcook/pipcook-plugins-model-train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-model-train)， 此插件主要是启动上一环节加载的模型和相关的数据进行模型训练的
+我们提供了内置的模型训练插件 [@pipcook/pipcook-plugins-detection-detectron-model-train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-train)， 此插件主要是启动上一环节加载的模型和相关的数据进行模型训练的
 
 <a name="WbFYq"></a>
 #### Model Evaluate
-我们提供了内置的模型评估插件 [@pipcook/pipcook-plugins-model-evaluate](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-bayesian-classifier-model-train), 此插件主要是读入之前的数据中的测试集的部分(如果有)和训练好的模型，对模型的表现进行评估，对于标准的 TfJs 的模型，将会返回根据设定的 metrics 指标
+我们提供了内置的模型评估插件 [@pipcook/pipcook-plugins-detection-detectron-model-evaluate](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-detection-detectron-model-evaluate), 此插件将会对模型通过测试集进行评估
 
 
 <a name="iNyBx"></a>
 ## 文本分类
-我们内置了多个插件可以组合完成一个文本分类的 pipeline，主要我们这个阶段内置的文本分类是基于传统机器学习贝叶斯分类器的，并非深度模型，此条 pipeline 主要是用来展示 pipcook 也可以用来进行传统机器学习的训练，后续我们期望开发者们可以贡献一条基于深度 nlp 模型的文本分类管道
+我们内置了多个插件可以组合完成一个文本分类的 pipeline，主要我们这个阶段内置的文本分类是基于传统机器学习贝叶斯分类器的，并非深度模型，此条 pipeline 主要是用来展示 pipcook 也可以用来进行传统机器学习的训练，后续我们期望开发者们可以贡献一条基于深度 nlp 模型的文本分类管道，相关代码您可以在[这里](https://github.com/alibaba/pipcook/blob/master/example/pipeline-text-bayes-classification.js)找到
 
 <a name="NHa7O"></a>
 #### Data Collect
