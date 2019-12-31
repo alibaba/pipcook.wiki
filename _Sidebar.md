@@ -17,7 +17,6 @@
     * [pipcook plugins local mobilenet model load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-local-mobilenet-model-load)
     * [pipcook plugins bayesian classifier model load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-bayesian-classifier-model-load)
     * [pipcook plugins simple cnn model load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-simple-cnn-model-load)
-    * [pipcook plugins image detection model load](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-image-detection-model-load)
     * [pipcook plugins model train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-model-train)
     * [pipcook plugins bayesian classifier model train](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-bayesian-classifier-model-train)
     * [pipcook plugins image coco data collect](https://github.com/alibaba/pipcook/wiki/pipcook-plugins-image-coco-data-collect)
