@@ -11,6 +11,7 @@
     * [Model Load](https://github.com/alibaba/pipcook/wiki/ModelLoad-%E6%8F%92%E4%BB%B6)
     * [Model Train](https://github.com/alibaba/pipcook/wiki/ModelTrain-%E6%8F%92%E4%BB%B6)
     * [Model Evaluate](https://github.com/alibaba/pipcook/wiki/ModelEvaluate-%E6%8F%92%E4%BB%B6)
+    * [Model Deploy](https://github.com/alibaba/pipcook/wiki/ModelDeploy-%E6%8F%92%E4%BB%B6)
     * [如何开发调试一个插件](https://github.com/alibaba/pipcook/wiki/%E5%A6%82%E4%BD%95%E5%BC%80%E5%8F%91%E4%B8%80%E4%B8%AA%E6%8F%92%E4%BB%B6)
     * [如何贡献](https://github.com/alibaba/pipcook/wiki/%E5%A6%82%E4%BD%95%E8%B4%A1%E7%8C%AE)
   * [插件介绍](https://github.com/alibaba/pipcook/wiki/%E6%8F%92%E4%BB%B6%E4%BB%8B%E7%BB%8D)
