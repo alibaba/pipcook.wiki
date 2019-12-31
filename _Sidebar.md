@@ -4,6 +4,7 @@
   * [数据集](https://github.com/alibaba/pipcook/wiki/%E6%95%B0%E6%8D%AE%E9%9B%86)
   * [想要使用 python?](https://github.com/alibaba/pipcook/wiki/%E6%83%B3%E8%A6%81%E4%BD%BF%E7%94%A8python%EF%BC%9F)
   * [内置 pipeline 详细介绍](https://github.com/alibaba/pipcook/wiki/%E5%86%85%E7%BD%AE-pipeline-%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D)
+  * [加载一个训练好的模型进行预测或者再次训练](https://github.com/alibaba/pipcook/wiki/%E5%8A%A0%E8%BD%BD%E4%B8%80%E4%B8%AA%E8%AE%AD%E7%BB%83%E5%A5%BD%E7%9A%84%E6%A8%A1%E5%9E%8B%E8%BF%9B%E8%A1%8C%E9%A2%84%E6%B5%8B%E6%88%96%E8%80%85%E5%86%8D%E6%AC%A1%E8%AE%AD%E7%BB%83)
   * [开发者手册](https://github.com/alibaba/pipcook/wiki/%E5%BC%80%E5%8F%91%E8%80%85%E6%89%8B%E5%86%8C)
     * [Data Collect](https://github.com/alibaba/pipcook/wiki/DataCollect-%E6%8F%92%E4%BB%B6)
     * [Data Access](https://github.com/alibaba/pipcook/wiki/DataAccess-%E6%8F%92%E4%BB%B6)
